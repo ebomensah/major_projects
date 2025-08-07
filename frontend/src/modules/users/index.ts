@@ -1,0 +1,6 @@
+export { default as Login } from './pages/Login'
+export { default as PatientRegistration } from './pages/PatientRegistration'
+export { default as DoctorRegistration } from './pages/DoctorRegistration'
+export { default as PatientDashboard } from './pages/PatientDashboard'
+export { default as DoctorDashboard } from './pages/DoctorDashboard'
+export { default as Dashboard } from './pages/Dashboard'
